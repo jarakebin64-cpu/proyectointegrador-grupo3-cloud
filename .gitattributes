@@ -1,0 +1,3 @@
+# El proyecto se ejecuta en Linux (contenedores y WSL), así que fijamos saltos de línea LF.
+* text=auto eol=lf
+*.png binary
